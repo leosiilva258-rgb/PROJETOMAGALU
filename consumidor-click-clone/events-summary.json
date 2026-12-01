@@ -1,0 +1,48 @@
+{
+  "steps": [
+    {
+      "id": "scenario_start",
+      "url": "https://consumidor.click/quiz/",
+      "status": "completed"
+    },
+    {
+      "id": "quiz",
+      "url": "https://consumidor.click/quiz/",
+      "status": "completed"
+    },
+    {
+      "id": "loja",
+      "url": "https://consumidor.click/",
+      "status": "completed"
+    },
+    {
+      "id": "loja-carrega",
+      "url": "https://consumidor.click/",
+      "status": "completed"
+    },
+    {
+      "id": "checkout-dados",
+      "url": "https://consumidor.click/dados",
+      "status": "completed"
+    },
+    {
+      "id": "checkout-carrega",
+      "url": "https://consumidor.click/dados",
+      "status": "completed"
+    }
+  ],
+  "origins": [
+    "https://consumidor.click",
+    "https://storage.googleapis.com",
+    "https://jnaotqjwdorxhcjuafjd.supabase.co",
+    "https://connect.facebook.net",
+    "https://www.facebook.com",
+    "https://a-static.mlcdn.com.br",
+    "https://m.magazineluiza.com.br",
+    "https://api.ipify.org",
+    "https://www.mercadopago.com",
+    "https://api.mercadopago.com",
+    "https://www.mercadolibre.com",
+    "https://www.mercadolivre.com"
+  ]
+}

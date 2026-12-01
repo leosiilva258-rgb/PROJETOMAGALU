@@ -1,0 +1,331 @@
+[
+  {
+    "url": "https://consumidor.click/quiz/",
+    "phase": "response",
+    "file": "85e5f1eed806fa8b2b8b.bin",
+    "bytes": 1766,
+    "media_type": "text/html"
+  },
+  {
+    "url": "https://consumidor.click/assets/logo-loja-BjrTdhMd.png",
+    "phase": "response",
+    "file": "f4a2b0a92ca1b45e4c5f.png",
+    "bytes": 5464,
+    "media_type": "image/png"
+  },
+  {
+    "url": "https://consumidor.click/assets/quiz-new-1-Bc99aAGl.webp",
+    "phase": "response",
+    "file": "d1367ff346120aeacf01.webp",
+    "bytes": 15634,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://consumidor.click/assets/66-CGaEmZJV.webp",
+    "phase": "response",
+    "file": "3a3679f65b56065b56d0.webp",
+    "bytes": 53046,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://consumidor.click/assets/quiz-new-3-BwT_b10b.webp",
+    "phase": "response",
+    "file": "7bb936ed4440f092e4a4.webp",
+    "bytes": 31382,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://consumidor.click/assets/5-r96NrIli.webp",
+    "phase": "response",
+    "file": "5b85e671aede9b69598d.webp",
+    "bytes": 39906,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://storage.googleapis.com/gpt-engineer-file-uploads/XvHJeQRXi9V1h3YGPIdANXDOVXQ2/uploads/1770238101776-logo_magazine-luiza-loja-online_asIky4.png",
+    "phase": "response",
+    "file": "2d78dca2a1bf29e310c3.png",
+    "bytes": 23926,
+    "media_type": "image/png"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=in.%28pix_max_amount%2Cpix_limit_enabled%29",
+    "phase": "response",
+    "file": "2bbb9c2f0ab008d2c565.bin",
+    "bytes": 87,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=value&key=eq.meta_pixel_id",
+    "phase": "response",
+    "file": "3ce3980cf0116a69c3f2.bin",
+    "bytes": 30,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://consumidor.click/",
+    "phase": "response",
+    "file": "8d5f3168df3976f7f13b.bin",
+    "bytes": 1766,
+    "media_type": "text/html"
+  },
+  {
+    "url": "https://consumidor.click/assets/logo-loja-BjrTdhMd.png",
+    "phase": "response",
+    "file": "f4a2b0a92ca1b45e4c5f.png",
+    "bytes": 5464,
+    "media_type": "image/png"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=value&key=eq.meta_pixel_id",
+    "phase": "response",
+    "file": "3ce3980cf0116a69c3f2.bin",
+    "bytes": 30,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=in.%28store_add_to_cart_enabled%2Cproduct_add_to_cart_destination%29",
+    "phase": "response",
+    "file": "f0d3349584ff6d0d39a6.bin",
+    "bytes": 112,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://m.magazineluiza.com.br/a-static/420x420/geladeira-frost-free-duplex-consul-455-litros-branca-crm56mb/consul/326195055/55b5c8853b1108882125bc2b7f3eb74c.jpeg",
+    "phase": "response",
+    "file": "fe285edbfd8d55ee690b.jpeg",
+    "bytes": 938,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=in.%28pix_max_amount%2Cpix_limit_enabled%29",
+    "phase": "response",
+    "file": "2bbb9c2f0ab008d2c565.bin",
+    "bytes": 87,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/collections?select=id%2Cname%2Cslug&is_active=eq.true&order=display_order.asc",
+    "phase": "response",
+    "file": "655eab188f8770e79de0.bin",
+    "bytes": 478,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/smart-tv-55-samsung-4k-uhd-crystal-uhd-un55u8600fgxzd-tizen-bixby-3-hdmi/magazineluiza/240147500/21a8c7bbd53e71c626a2a79f506a4aa2.jpg",
+    "phase": "response",
+    "file": "54c66e70f68147c0c3d3.jpg",
+    "bytes": 20524,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/geladeira-brastemp-frost-free-inverse-591-litros-inox-bre85mk/whirlpool/326196058/af7fc91d656f54496398e3d1c1bd6635.jpeg",
+    "phase": "response",
+    "file": "d40b18a8c2137b2e40e3.jpeg",
+    "bytes": 1582,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/ar-condicionado-split-inverter-12000-btus-samsung-windfree-ai-wi-fi-high-wall-so-frio-ar12dyfaawknaz-ar12dyfaawkxaz-220v/frigelar2/kit10963/53b5ed61a9b60a402c68daa45b12f7ee.jpeg",
+    "phase": "response",
+    "file": "6baa2bff47e01d187269.jpeg",
+    "bytes": 8202,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/fogao-5-bocas-atlas-preto-mesa-de-vidro-monaco-top-glass/magazineluiza/225278200/aabe66e3ab07422a5abeb50efe5270d1.jpg",
+    "phase": "response",
+    "file": "8dd7fe1a9676e0b39ee7.jpg",
+    "bytes": 7070,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/smartphone-samsung-galaxy-s24-ultra-68-galaxy-ai-256gb-titanio-preto-5g-12gb-ram-cam-quadrupla-200mp-selfie-12mp-bateria-5000mah-dual-chip/magazineluiza/238093700/644e1b280286468222d80eed5a422b10.jpg",
+    "phase": "response",
+    "file": "d100549a6824845eef16.jpg",
+    "bytes": 7236,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/smart-tv-65-samsung-4k-uhd-crystal-uhd-un65u8600fgxzd-tizen-bixby-3-hdmi/magazineluiza/240148500/f95f4d01b234a2a784121f20061f0e34.jpg",
+    "phase": "response",
+    "file": "0e452990d0e84a7f7dd9.jpg",
+    "bytes": 20528,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/caixa-de-som-bluetooth-jbl-partybox-720-harman/harmandobrasil/28913965/06265ac4be14ab5f9ca79cf1ca9a8702.jpeg",
+    "phase": "response",
+    "file": "317d11ca056595ac2361.jpeg",
+    "bytes": 4980,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/samsung-galaxy-s25-ultra-5g-256gb-galaxy-ai-titanio-preto-69-12gb-ram-cam-quadrupla-200-50-10-50mp-bateria-5000mah-dual-chip/magazineluiza/238922200/82aace73cd099f35086c16dac7bebe78.jpg",
+    "phase": "response",
+    "file": "9e091a5c146fd46eb314.jpg",
+    "bytes": 6486,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/micro-ondas-electrolux-36l-inox-efficient-com-descongelamento-assistido-me36s/magazineluiza/235613100/26d24286365b3b743aa78a46a3824a10.jpg",
+    "phase": "response",
+    "file": "18e47609651472ff6828.jpg",
+    "bytes": 4226,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/notebook-asus-tuf-gaming-f16-fx607vjrl002-intel-core-5-8gb-ram-512gb-ssd-keepos-nvidia-rtx-3050-16-led-fhd-mecha-gray/topswapping/fx607vj-rl002/2ae7ae461e37e506e9dfac28e33b568b.jpeg",
+    "phase": "response",
+    "file": "e9bd7f91020c8564f812.jpeg",
+    "bytes": 5264,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/xiaomi-14t-pro-dual-sim-512gb-12gb-ram-nfc-leica-global-5g/atacadoimport/14tpro/cabb17149cb0c9a52a7f8f9ca65031be.jpeg",
+    "phase": "response",
+    "file": "92b8b490bf20b712c5d9.jpeg",
+    "bytes": 6886,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/usado-iphone-16-pro-max-256gb-titanio-preto-excelente-apple/ecophone/brzdev13190/9e079a6f910b388039e75f9b8cb63a7d.jpeg",
+    "phase": "response",
+    "file": "21321f82ccd5e0a3732e.jpeg",
+    "bytes": 4610,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/800x800/apple-iphone-17-pro-max-256gb-prateado-69-48mp-ios-5g/magazineluiza/240588500/c04e2b04c11b11d9adc41799d6bffe6d.jpg",
+    "phase": "response",
+    "file": "3e75f681611d65d6ef1f.jpg",
+    "bytes": 10360,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/usado-iphone-16-pro-max-256gb-branco-excelente-trocafy-apple/trocafy/328366/0cc08fc4d524be304f2e47bbb967ad62.jpeg",
+    "phase": "response",
+    "file": "8a9a6fea718830e5be24.jpeg",
+    "bytes": 3348,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/sofa-retratil-reclinavel-4-lugares-suede-brunello-linoforte/magazineluiza/236996300/1611937576bb74dcde378f9068cd055f.jpg",
+    "phase": "response",
+    "file": "ebe54f6b9f24df971018.jpg",
+    "bytes": 5760,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/lava-e-seca-samsung-13kg-ai-control-wd13fg-digital-inverter-smart-fria-e-quente-inox/magazineluiza/240787600/8781b89be4acf41de0d1dbe9de9d2264.jpg",
+    "phase": "response",
+    "file": "bedbded2ebc8ea2e97cb.jpg",
+    "bytes": 3226,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/800x800/notebook-acer-aspire-go-intel-core-i5-13420h-8gb-ram-512gb-ssd-156-full-hd-windows-11-ag15-71p-53gm/magazineluiza/240354400/a1ff434e6d3ccdf623530833d22c3915.jpg",
+    "phase": "response",
+    "file": "3d3fdbb1602c23deba72.jpg",
+    "bytes": 20502,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/ar-condicionado-de-janela-consul-7-500-btus-frio-mecanico-branco-ccb07fb-127v/comprebel2/77197/65b69408ce1bc9a7244222b6c1966b1c.jpeg",
+    "phase": "response",
+    "file": "2143a7753cea5004947d.jpeg",
+    "bytes": 12740,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://a-static.mlcdn.com.br/470x352/air-fryer-mondial-pratic-af-30-i-preta-35l-com-timer/magazineluiza/236478700/93fafb57bdca577e1e9bf6e13486a5c0.jpg",
+    "phase": "response",
+    "file": "e14a2d995ef2f2ad81f1.jpg",
+    "bytes": 8450,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://consumidor.click/checkout/dados/",
+    "phase": "response",
+    "file": "11c66343ad980277081d.bin",
+    "bytes": 1766,
+    "media_type": "text/html"
+  },
+  {
+    "url": "https://consumidor.click/assets/logo-magalu-new-BT_9dV-d.webp",
+    "phase": "response",
+    "file": "5e59cda6209e0e53c733.webp",
+    "bytes": 9690,
+    "media_type": "image/webp"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=value&key=eq.meta_pixel_id",
+    "phase": "response",
+    "file": "3ce3980cf0116a69c3f2.bin",
+    "bytes": 30,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=in.%28pix_max_amount%2Cpix_limit_enabled%29",
+    "phase": "response",
+    "file": "2bbb9c2f0ab008d2c565.bin",
+    "bytes": 87,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=in.%28pix_max_amount%2Cpix_limit_enabled%29",
+    "phase": "response",
+    "file": "2bbb9c2f0ab008d2c565.bin",
+    "bytes": 87,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://jnaotqjwdorxhcjuafjd.supabase.co/rest/v1/checkout_settings?select=key%2Cvalue&key=eq.disable_credit_card",
+    "phase": "response",
+    "file": "3b59c907e60d18dc33ba.bin",
+    "bytes": 47,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://api.ipify.org/?format=json",
+    "phase": "response",
+    "file": "bae3846c405889a37b9c.bin",
+    "bytes": 21,
+    "media_type": "application/json"
+  },
+  {
+    "url": "https://www.mercadopago.com/v2/security.js",
+    "phase": "response",
+    "file": "070b295aa58c852aa1d2.js",
+    "bytes": 4941,
+    "media_type": "application/javascript"
+  },
+  {
+    "url": "https://api.mercadopago.com/v1/device_sessions/web_device",
+    "phase": "response",
+    "file": "f7b29c7b1371363a56aa.bin",
+    "bytes": 59900,
+    "media_type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://www.mercadolibre.com/jms/lgz/background/session/armor.45f1c9e0f084f5c18dc10f10db789e1aaeda063f14432bdbadadb0bf6a9628ee51b9e0b4793e0c61344791edad3d1f55c3a38833003e17e2d18be357f83bcd0cd6433670244d38228a35cba27ebce975fb48a5d5a5184b6696dab2ec1c7805c0.ddcef87e5f29b81c554d26519875b1d5?background=armor.45f1c9e0f084f5c18dc10f10db789e1aaeda063f14432bdbadadb0bf6a9628ee51b9e0b4793e0c61344791edad3d1f55c3a38833003e17e2d18be357f83bcd0cd6433670244d38228a35cba27ebce975fb48a5d5a5184b6696dab2ec1c7805c0.ddcef87e5f29b81c554d26519875b1d5&message=eyJqc190eXBlIjoianNfY29va2llIiwidmFsdWUiOiJ4In0%3D",
+    "phase": "response",
+    "file": "db36308c11d53afd00e7.ddcef87e5",
+    "bytes": 78,
+    "media_type": "image/svg+xml"
+  },
+  {
+    "url": "https://www.mercadolivre.com/jms/mlb/lgz/background/session/armor.45f1c9e0f084f5c18dc10f10db789e1aaeda063f14432bdbadadb0bf6a9628ee51b9e0b4793e0c61344791edad3d1f55c3a38833003e17e2d18be357f83bcd0cd6433670244d38228a35cba27ebce975fb48a5d5a5184b6696dab2ec1c7805c0.ddcef87e5f29b81c554d26519875b1d5?message=eyJqc3V1aWQiOiIiLCJpZGJ1dWlkIjoiIiwic3VwcG9ydF9pZGIiOmZhbHNlLCJqc190eXBlIjoianNfc3RvcmFnZXMiLCJ0aW1lIjp7ImpzdXVpZCI6MCwiaWRidXVpZCI6MCwic2NyaXB0X3RvdGFsIjo0Mjd9fQ%3D%3D",
+    "phase": "response",
+    "file": "50c557835b6d9ef66368.ddcef87e5",
+    "bytes": 78,
+    "media_type": "image/svg+xml"
+  },
+  {
+    "url": "https://www.mercadolivre.com/jms/mlb/lgz/background/session/armor.45f1c9e0f084f5c18dc10f10db789e1aaeda063f14432bdbadadb0bf6a9628ee51b9e0b4793e0c61344791edad3d1f55c3a38833003e17e2d18be357f83bcd0cd6433670244d38228a35cba27ebce975fb48a5d5a5184b6696dab2ec1c7805c0.ddcef87e5f29b81c554d26519875b1d5?background=armor.45f1c9e0f084f5c18dc10f10db789e1aaeda063f14432bdbadadb0bf6a9628ee51b9e0b4793e0c61344791edad3d1f55c3a38833003e17e2d18be357f83bcd0cd6433670244d38228a35cba27ebce975fb48a5d5a5184b6696dab2ec1c7805c0.ddcef87e5f29b81c554d26519875b1d5&message=eyJhZF9ibG9jayI6ZmFsc2UsImNhbnZhcyI6IjcwMzlhYjNlMGUyYjUzZWQ5MTMxMTM2N2UxYTYwNDRkIiwiY29ubmVjdGlvbiI6eyJkb3dubGluayI6IjEuMyIsInJ0dCI6IjEwMCIsInR5cGUiOiI0ZyJ9LCJjb29raWVfZW5hYmxlZCI6dHJ1ZSwiZGV2aWNlX21lbW9yeSI6MTYsImRvX25vdF90cmFjayI6bnVsbCwiZm9udHMiOnsib3MiOi0xNjM5NTkyNTUsIm90aGVyX29zIjoiW1wie1xcXCJDb25zb2xhc1xcXCIgOjN9XCIsXCJ7XFxcIkhlbHZldGljYVxcXCIgOjN9XCIsXCJ7XFxcIkNvdXJpZXJcXFwiIDozfVwiXSIsIm5vdF9vcyI6LTY5NzE5MjIyM30sImhhcmR3YXJlX2NvbmN1cnJlbmN5IjoxMiwiaGlzdG9yeSI6MywiaW5jb2duaXRvIjpmYWxzZSwiaXNfbXNob3BzIjpmYWxzZSwianNfdHlwZSI6ImpzX2hhc2giLCJsYW5nIjoicHQtQlIiLCJsYW5ndWFnZXMiOlsicHQtQlIiLCJwdCIsImVuLVVTIiwiZW4iXSwibGl0ZXJhbF9jb2xvcnMiOjE1OTE0Mjc1ODYsImxvY2FsX3N0b3JhZ2UiOnRydWUsIm1hdGhfbnVtYmVyIjoxMTAyMy4zODc0MDYxNTA5NCwib3Blbl9kYXRhYmFzZSI6ZmFsc2UsInBpeGVsX3JhdGlvIjoxLCJwbGF0Zm9ybSI6IldpbjMyIiwid2ViZ2wiOnsiaW1hZ2UiOiJkNzM3MTY2NzEyN2YzMTU4YWM3OTJkM2VjZmE2ODY3MSIsInJlcG9ydCI6IjA3YmI3N2RmNWM4MDU1MjM1MDI0ZGY4NTUzMGIyYTgwIiwidmVuZG9yIjoiR29vZ2xlIEluYy4gKEFNRCkiLCJyZW5kZXJlciI6IkFOR0xFIChBTUQsIEFNRCBSYWRlb24oVE0pIEdyYXBoaWNzICgweDAwMDAxNjM4KSBEaXJlY3QzRDExIHZzXzVfMCBwc181XzAsIEQzRDExKSJ9LCJwbHVnaW5zIjp7fSwicmVzb2x1dGlvbiI6IjEwODB4MTkyMHgyNCIsInNjcmVlbiI6eyJvcmllbnRhdGlvbiI6MCwidHlwZSI6ImxhbmRzY2FwZS1wcmltYXJ5IiwiYXZhaWxfaGVpZ2h0IjoxMDgwLCJhdmFpbF9sZWZ0IjowLCJhdmFpbF90b3AiOjAsImF2YWlsX3dpZHRoIjoxOTIwfSwic2Vzc2lvbl9zdG9yYWdlIjp0cnVlLCJ0aW1lIjp7ImNhbnZhcyI6NzksIndlYmdsIjoyOCwidXNlcmZvbnRzIjo3MSwiYnJvd3NlcnBsdWdpbnMiOjEsInBsdWdpbnMiOjAsImluc3RhbGxlZGZvbnRzIjo3NywiaGFzaCI6MjYzLCJ0b3RhbCI6MjYzfSwidGltZV9iYXNlZF9mcCI6MC4xMDAwMDAwMDE0OTAxMTYxMiwidGltZV96b25lX25hbWUiOiJVVEMiLCJ0aW1lX3pvbmVfb2Zmc2V0IjowLCJ0b3VjaF9wb2ludHMiOjAsInVzZXJfYWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU4LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJ2ZW5kb3IiOiJHb29nbGUgSW5jLiIsIndpbmRvd19zaXplIjp7ImlubmVyIjoiOTAweDEyODAiLCJvdXRlciI6IjEwMTJ4OTQ1In0sIndlYmRyaXZlciI6ZmFsc2UsImluc3RhbGxlZF9mb250cyI6WyJDYW1icmlhIE1hdGgiLCJDZW50dXJ5IiwiR2FyYW1vbmQiLCJMdWNpZGEgSGFuZHdyaXRpbmciLCJNaWNyb3NvZnQgU2FucyBTZXJpZiIsIk1vbm90eXBlIENvcnNpdmEiLCJNUyBHb3RoaWMiLCJNUyBQR290aGljIiwiTVMgUmVmZXJlbmNlIFNhbnMgU2VyaWYiLCJNUyBTYW5zIFNlcmlmIiwiTVMgU2VyaWYiLCJQYXB5cnVzIiwiU2Vnb2UgUHJpbnQiLCJTZWdvZSBTY3JpcHQiLCJTZWdvZSBVSSIsIlNlZ29lIFVJIExpZ2h0IiwiU2Vnb2UgVUkgU2VtaWJvbGQiLCJTZWdvZSBVSSBTeW1ib2wiLCJUaW1lcyIsIldpbmdkaW5ncyIsIldpbmdkaW5ncyAyIiwiV2luZ2RpbmdzIDMiXSwiaW5zdGFsbGVkX3BsdWdpbnMiOlsiUERGIFZpZXdlcjo6UG9ydGFibGUgRG9jdW1lbnQgRm9ybWF0OjphcHBsaWNhdGlvbi9wZGZ%2BcGRmLHRleHQvcGRmfnBkZiIsIkNocm9tZSBQREYgVmlld2VyOjpQb3J0YWJsZSBEb2N1bWVudCBGb3JtYXQ6OmFwcGxpY2F0aW9uL3BkZn5wZGYsdGV4dC9wZGZ%2BcGRmIiwiQ2hyb21pdW0gUERGIFZpZXdlcjo6UG9ydGFibGUgRG9jdW1lbnQgRm9ybWF0OjphcHBsaWNhdGlvbi9wZGZ%2BcGRmLHRleHQvcGRmfnBkZiIsIk1pY3Jvc29mdCBFZGdlIFBERiBWaWV3ZXI6OlBvcnRhYmxlIERvY3VtZW50IEZvcm1hdDo6YXBwbGljYXRpb24vcGRmfnBkZix0ZXh0L3BkZn5wZGYiLCJXZWJLaXQgYnVpbHQtaW4gUERGOjpQb3J0YWJsZSBEb2N1bWVudCBGb3JtYXQ6OmFwcGxpY2F0aW9uL3BkZn5wZGYsdGV4dC9wZGZ%2BcGRmIl0sImxpZ2h0X3ZlcnNpb24iOmZhbHNlLCJyZWZlcmVyIjpudWxsLCJ3ZWJjYW0iOnRydWUsImRlcHJlY2F0aW9uX2xhYmVsIjpmYWxzZSwicndzX3NjcmlwdCI6ZmFsc2UsInNlbmRfdGltZSI6NTUsImhhc19zZXNzaW9uX2lkIjp0cnVlfQ%3D%3D",
+    "phase": "response",
+    "file": "71fd254aa470d40c90b4.ddcef87e5",
+    "bytes": 78,
+    "media_type": "image/svg+xml"
+  }
+]
